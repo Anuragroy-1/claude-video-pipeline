@@ -41,5 +41,5 @@ Also installed: Homebrew, Node 18+, ffmpeg, uv, Claude Code, Python venvs (`.ven
 ## First-run downloads (free, cached)
 
 - Kokoro voice ~350 MB on the first `voice.py` run.
-- Whisper + audio models ~1.5 GB during the first `reverse-video` teardown (Rick style).
+- Whisper + two audio-listening models ~2.7 GB during the first `reverse-video` teardown (Rick style).
 - Remotion's headless browser ~130 MB before the first render (the setup pre-downloads it).

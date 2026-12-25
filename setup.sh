@@ -230,8 +230,8 @@ WHAT YOU HAVE NOW
 
 FIRST-RUN DOWNLOADS (free, cached after that):
   - Kokoro narrator voice  ~350 MB, downloads on the first voice.py run
-  - Whisper (word timing) ~1.5 GB total with the audio-listening models,
-    downloads during the first reverse-video teardown
+  - Whisper + two audio-listening models ~2.7 GB, download during the
+    first reverse-video teardown (Rick style)
 
 NOT INSTALLED HERE (on purpose):
   - YouTube upload/scheduling — publishing runs from the main machine.
