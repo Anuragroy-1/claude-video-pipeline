@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.venvs/
+.env
+bin/
+out/
+stills/
+examples/test.mp4

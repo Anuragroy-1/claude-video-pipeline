@@ -1,0 +1,590 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "shots": [
+  {
+   "start": 0,
+   "end": 12.4,
+   "els": [
+    {
+     "type": "sun",
+     "x": 60,
+     "y": 1000,
+     "r": 30
+    },
+    {
+     "type": "planet",
+     "kind": "jupiter",
+     "seed": 7,
+     "x": 1300,
+     "y": 560,
+     "r": 420,
+     "light": 2.6,
+     "spin": 0.05
+    },
+    {
+     "type": "astronaut",
+     "x": 520,
+     "y": 640,
+     "s": 48,
+     "vx": 12,
+     "rot": 0.35
+    },
+    {
+     "type": "you",
+     "x": 545,
+     "y": 600,
+     "lx": 330,
+     "ly": 390,
+     "t0": 0.34
+    },
+    {
+     "type": "title",
+     "text": "JUPITER",
+     "sub": "5TH PLANET FROM THE SUN \u00b7 GAS GIANT",
+     "t0": 1.5,
+     "dur": 3.8
+    },
+    {
+     "type": "caption",
+     "text": "it has *no surface*",
+     "t0": 7.16,
+     "dur": 3.4
+    },
+    {
+     "type": "caption",
+     "text": "nothing down there to *hit* you",
+     "t0": 8.98,
+     "dur": 3.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.12,
+    "fx": 0.62
+   }
+  },
+  {
+   "start": 12.82,
+   "end": 17.24,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "jupiter",
+     "seed": 7,
+     "x": 960,
+     "y": 700,
+     "r": 700,
+     "light": 2.4,
+     "spin": 0.04
+    },
+    {
+     "type": "astronaut",
+     "x": 800,
+     "y": 420,
+     "s": 80,
+     "vy": 40,
+     "spin": 0.5
+    },
+    {
+     "type": "flash",
+     "dur": 0.18,
+     "a": 0.45,
+     "t0": 0.05
+    },
+    {
+     "type": "scan",
+     "text": "SOMETHING IS TICKING",
+     "t0": 0.4,
+     "dur": 3.4
+    },
+    {
+     "type": "caption",
+     "text": "your dosimeter starts *ticking*",
+     "t0": 0.56,
+     "dur": 2.3
+    },
+    {
+     "type": "pill",
+     "text": "IT NEVER TICKS AT HOME",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.18,
+     "t0": 2.62
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   }
+  },
+  {
+   "start": 17.34,
+   "end": 19.24,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "jupiter",
+     "seed": 7,
+     "x": 960,
+     "y": 1500,
+     "r": 1100,
+     "light": 2.2,
+     "spin": 0.03
+    },
+    {
+     "type": "astronaut",
+     "x": 960,
+     "y": 400,
+     "s": 100,
+     "spin": 0.9,
+     "vy": 30
+    },
+    {
+     "type": "big",
+     "text": "WHAT KILLS YOU FIRST?",
+     "size": 110,
+     "y": 0.16,
+     "tone": "yellow",
+     "t0": 0.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.1,
+    "fy": 0.4
+   }
+  },
+  {
+   "start": 19.28,
+   "end": 34.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "jupiter",
+     "seed": 7,
+     "x": 400,
+     "y": 560,
+     "r": 500,
+     "light": 2.6,
+     "spin": 0.04
+    },
+    {
+     "type": "astronaut",
+     "x": 1180,
+     "y": 380,
+     "s": 70,
+     "spin": 0.4
+    },
+    {
+     "type": "chapter",
+     "n": "KILLER #1",
+     "text": "THE RADIATION",
+     "dur": 0.9
+    },
+    {
+     "type": "caption",
+     "text": "an *invisible fence*",
+     "t0": 4.24,
+     "dur": 2.6
+    },
+    {
+     "type": "radar",
+     "label": "JUPITER'S BELTS",
+     "x": 0.66,
+     "y": 0.48,
+     "r": 210,
+     "blips": [
+      {
+       "x": -0.35,
+       "y": -0.25,
+       "label": "IO ORBIT",
+       "red": true
+      },
+      {
+       "x": 0.4,
+       "y": 0.35,
+       "red": true
+      },
+      {
+       "x": -0.1,
+       "y": 0.55,
+       "label": "YOU",
+       "red": true
+      }
+     ],
+     "t0": 3.02
+    },
+    {
+     "type": "counter",
+     "label": "LETHAL DOSES PER DAY",
+     "from": 0,
+     "to": 10,
+     "unit": "\u00d7",
+     "x": 0.05,
+     "y": 0.08,
+     "t0": 7.42,
+     "t1": 1.5
+    },
+    {
+     "type": "tag",
+     "text": "ONE WIDELY CITED ESTIMATE",
+     "x": 0.05,
+     "y": 0.17,
+     "t0": 8.32
+    },
+    {
+     "type": "doc",
+     "org": "NASA \u00b7 JUNO PROGRAM",
+     "title": "SHIELDING APPLICATION",
+     "fields": [
+      [
+       "VAULT",
+       "TITANIUM"
+      ],
+      [
+       "APPLICANT",
+       "YOU"
+      ],
+      [
+       "MATERIAL",
+       "FABRIC"
+      ]
+     ],
+     "stamp": "DENIED",
+     "stampAt": 13.2,
+     "stampTone": "red",
+     "x": 0.5,
+     "y": 0.52,
+     "w": 560,
+     "h": 430,
+     "rot": -0.03,
+     "t0": 10.32
+    },
+    {
+     "type": "caption",
+     "text": "you wore a *fabric* suit",
+     "y": 0.86,
+     "t0": 13.32,
+     "dur": 2.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   }
+  },
+  {
+   "start": 34.68,
+   "end": 48.5,
+   "els": [
+    {
+     "type": "descent",
+     "sky": [
+      "#e6cfa3",
+      "#9c6a2e"
+     ],
+     "cols": [
+      "#f0ddb4",
+      "#cf9f5e",
+      "#9c6a2e"
+     ],
+     "speed": 620,
+     "rain": "#f5f0e0"
+    },
+    {
+     "type": "astronaut",
+     "x": 1420,
+     "y": 640,
+     "s": 110,
+     "spin": 0.6,
+     "rot": -0.3
+    },
+    {
+     "type": "chapter",
+     "n": "KILLER #2",
+     "text": "THE CLOUDS",
+     "dur": 0.9
+    },
+    {
+     "type": "thermo",
+     "from": 20,
+     "to": -145,
+     "min": -150,
+     "max": 40,
+     "label": "CLOUD-TOP TEMPERATURE",
+     "x": 0.12,
+     "y": 0.8,
+     "t0": 2.16,
+     "t1": 2.2
+    },
+    {
+     "type": "counter",
+     "label": "WIND AT THE CLOUD TOPS",
+     "from": 0,
+     "to": 400,
+     "unit": "km/h",
+     "x": 0.05,
+     "y": 0.08,
+     "t0": 5.82,
+     "t1": 1.7
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA21772.jpg",
+     "credit": "NASA/JPL \u00b7 Juno",
+     "tag": "REAL JUPITER CLOUDS \u00b7 JUNO, 2017",
+     "x": 0.5,
+     "y": 0.45,
+     "w": 780,
+     "h": 540,
+     "t0": 8.9,
+     "dur": 4.6,
+     "zoom": 0.1,
+     "rot": 0.015
+    },
+    {
+     "type": "caption",
+     "text": "colder than the *South Pole*",
+     "y": 0.88,
+     "t0": 9.3,
+     "dur": 2.8
+    },
+    {
+     "type": "stamp",
+     "text": "NOT A BEACH",
+     "tone": "yellow",
+     "x": 0.3,
+     "y": 0.2,
+     "rot": 0.1,
+     "t0": 11.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08,
+    "shake": 2
+   }
+  },
+  {
+   "start": 48.68,
+   "end": 65.8,
+   "els": [
+    {
+     "type": "descent",
+     "sky": [
+      "#6b3d18",
+      "#1c0c04"
+     ],
+     "cols": [
+      "#8a5524",
+      "#5c3212",
+      "#2a1206"
+     ],
+     "speed": 900
+    },
+    {
+     "type": "astronaut",
+     "x": 480,
+     "y": 520,
+     "s": 100,
+     "spin": 1.8,
+     "vy": 160,
+     "rot": 0.5
+    },
+    {
+     "type": "big",
+     "text": "NOT SOFT",
+     "sub": "THE RULE WAS THE TRAP",
+     "size": 140,
+     "y": 0.26,
+     "tone": "yellow",
+     "t0": 2.34
+    },
+    {
+     "type": "gauge",
+     "label": "AIR PRESSURE (EARTH = 1\u00d7)",
+     "from": 0,
+     "to": 100,
+     "max": 120,
+     "unit": "\u00d7",
+     "x": 0.5,
+     "y": 0.58,
+     "r": 170,
+     "t0": 6.28,
+     "t1": 2.2
+    },
+    {
+     "type": "pill",
+     "text": "HOTTER THAN LAVA",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.12,
+     "t0": 10.1
+    },
+    {
+     "type": "stamp",
+     "text": "SWALLOWED",
+     "x": 0.5,
+     "y": 0.38,
+     "size": 110,
+     "t0": 15.24
+    },
+    {
+     "type": "caption",
+     "text": "like a *meteor*",
+     "y": 0.84,
+     "t0": 16.18,
+     "dur": 1.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.06,
+    "zoomTo": 1.0,
+    "shake": 3
+   }
+  },
+  {
+   "start": 65.94,
+   "end": 73.4,
+   "els": [
+    {
+     "type": "descent",
+     "sky": [
+      "#4a2a10",
+      "#160a03"
+     ],
+     "cols": [
+      "#6b3d18",
+      "#42200c",
+      "#1c0c04"
+     ],
+     "speed": 300,
+     "alpha": 0.92
+    },
+    {
+     "type": "probe",
+     "x": 640,
+     "y": 860,
+     "s": 220,
+     "drop": 2.2,
+     "t0": 0.6,
+     "dead": 6.5,
+     "cook": 5
+    },
+    {
+     "type": "tag",
+     "text": "GALILEO PROBE \u00b7 DEC 7 1995 \u00b7 JUPITER",
+     "x": 0.05,
+     "y": 0.06,
+     "t0": 0.14
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA01259.jpg",
+     "credit": "NASA/JPL \u00b7 Hubble",
+     "tag": "HUBBLE WATCHED THE ENTRY SITE",
+     "x": 0.66,
+     "y": 0.44,
+     "w": 600,
+     "h": 470,
+     "t0": 2.56,
+     "dur": 4.2,
+     "rot": -0.02
+    },
+    {
+     "type": "timer",
+     "label": "SURVIVED",
+     "to": 3480,
+     "x": 0.06,
+     "y": 0.56,
+     "t0": 5.48,
+     "t1": 2.0,
+     "dead": 6.5
+    },
+    {
+     "type": "caption",
+     "text": "fifty-eight *minutes*",
+     "y": 0.18,
+     "t0": 6.02,
+     "dur": 2.6
+    },
+    {
+     "type": "stamp",
+     "text": "CRUSHED",
+     "x": 0.38,
+     "y": 0.68,
+     "rot": -0.12,
+     "t0": 7.06
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.1,
+    "fx": 0.4,
+    "fy": 0.6
+   }
+  },
+  {
+   "start": 73.58,
+   "end": 82.5,
+   "els": [
+    {
+     "type": "sun",
+     "x": 60,
+     "y": 1000,
+     "r": 30
+    },
+    {
+     "type": "planet",
+     "kind": "jupiter",
+     "seed": 7,
+     "x": 1250,
+     "y": 560,
+     "r": 400,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "astronaut",
+     "x": 540,
+     "y": 520,
+     "s": 48,
+     "rot": 0.3,
+     "vx": -6
+    },
+    {
+     "type": "caption",
+     "text": "no *landing*",
+     "t0": 0.0,
+     "dur": 1.7
+    },
+    {
+     "type": "caption",
+     "text": "no *surviving*",
+     "t0": 1.34,
+     "dur": 1.9
+    },
+    {
+     "type": "caption",
+     "text": "keeping what it *catches*",
+     "t0": 4.86,
+     "dur": 3.0
+    },
+    {
+     "type": "endcard",
+     "text": "WHICH WORLD NEXT?",
+     "ask": "Comment a world. I read every comment.",
+     "t0": 6.64
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.12,
+    "zoomTo": 1.0,
+    "fx": 0.62
+   },
+   "trans": "fade"
+  }
+ ]
+}
