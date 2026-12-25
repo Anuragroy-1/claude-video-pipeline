@@ -2,17 +2,22 @@
 # ============================================================================
 #  Claude video pipeline — one-command Mac setup
 #
-#  Installs BOTH animation styles, video generation only (no publishing):
+#  Installs ALL THREE animation capabilities, video generation only (no publishing):
 #    1. KILLER COSMOS  — the long-form "What Would Kill You First On ___"
 #                        space explainers (Orbit engine, Kokoro voice,
 #                        NASA evidence shots). The style already on YouTube.
 #    2. RICK STYLE     — animated 3D Shorts (three.js scenes in Remotion,
 #                        flat cartoon cast, flying camera, ink lines).
+#    3. ANIMATED SHORTS — the channel's own one-minute true-story pipeline:
+#                        Aldous the Archivist hosts every film, the style is
+#                        frozen from two shipped films, and the improvement
+#                        loop is replaced by one verification pass.
 #
 #  Installs: Homebrew, Node 18+, ffmpeg, uv, Claude Code, the Orbit skill,
-#  the /videos channel skill, both Python venvs, all node_modules, and both
-#  headless browsers. Safe to re-run any time. Fresh Mac: ~15-25 min,
-#  mostly downloads. You may be asked for your Mac password once (Homebrew).
+#  the /videos channel skill, the animated-shorts skill + engine, both
+#  Python venvs, all node_modules, and both headless browsers. Safe to
+#  re-run any time. Fresh Mac: ~15-25 min, mostly downloads. You may be
+#  asked for your Mac password once (Homebrew).
 #
 #  Run it:
 #    curl -fsSL https://raw.githubusercontent.com/Anuragroy-1/claude-video-pipeline/main/setup.sh | bash
@@ -206,6 +211,32 @@ else
   warn "doctor reported something missing — run it yourself to see: $RV_SKILL/.venv/bin/python -I $RV_SKILL/scripts/doctor.py"
 fi
 
+# ── 6b. Animated shorts: the channel's own pipeline (Aldous, calibrated) ──
+say "Animated shorts — the calibrated engine (npm install, not ci: the kit's lockfile)"
+ANIM_DIR="$PROJECT_DIR/animated-shorts-engine"
+if [ -f "$ANIM_DIR/package.json" ]; then
+  if (cd "$ANIM_DIR" && npm install --no-audit --no-fund --silent); then
+    ok "engine packages installed (Remotion 4 + three.js)"
+  else
+    warn "engine npm install failed — retry: (cd $ANIM_DIR && npm install)"
+  fi
+  if (cd "$ANIM_DIR" && npx remotion browser ensure >/dev/null 2>&1); then
+    ok "Remotion browser ready (shared with the Rick-style kit)"
+  else
+    warn "browser pre-download skipped — the first render downloads it (~130 MB)"
+  fi
+  say "Animated shorts smoke test (one frame of 'SCE to AUX', Aldous's debut)"
+  if (cd "$ANIM_DIR" && node scripts/stills.mjs 0 --id Sce >/dev/null 2>&1); then
+    ok "rendered a frame of SCE to AUX — the animated-shorts engine works"
+  else
+    warn "engine smoke test failed — try later: (cd $ANIM_DIR && node scripts/stills.mjs 0 --id Sce)"
+  fi
+else
+  bad "animated-shorts-engine missing from the kit (expected at $ANIM_DIR)"
+fi
+# The measurement ruler (reverse-video) is already installed by the Rick-style
+# section above — the animated-shorts verification pass shares it.
+
 # ── 7. Summary ─────────────────────────────────────────────────────────────
 printf '\n'
 printf '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n'
@@ -228,6 +259,13 @@ WHAT YOU HAVE NOW
     then say:  Make a Short in the style of <channel>: <link 1> <link 2> <link 3>.
                My idea: <one line>. Run the loop until I am back.
 
+  Animated shorts (one-minute true stories, Aldous the Archivist):
+    cd %s/animated-shorts-engine && claude
+    then say:  make an animated short   (or just name a story)
+    (research a true refusal-vindication story -> script for your OK ->
+     the calibrated voice -> build in Look A -> ONE verification pass ->
+     both cuts: vertical + landscape. No improvement loop.)
+
 FIRST-RUN DOWNLOADS (free, cached after that):
   - Kokoro narrator voice  ~350 MB, downloads on the first voice.py run
   - Whisper + two audio-listening models ~2.7 GB, download during the
@@ -241,5 +279,5 @@ NOT INSTALLED HERE (on purpose):
     record your own narration — both are supported.
 
 Re-run this setup any time — it only installs what is missing.
-' "$PROJECT_DIR"
+' "$PROJECT_DIR" "$PROJECT_DIR"
 exit "$([ "$FAILS" -eq 0 ] && echo 0 || echo 1)"

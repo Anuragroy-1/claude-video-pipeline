@@ -1,0 +1,8 @@
+{
+ "_about": "The mix for scripts/mix.py: the narration, one CC0 piano bed under it, no added discrete effects (the teardown heard 0-1 in theirs: the bed carries the energy). bed_under starts at 20 (STYLE.md: theirs measure -20 to -22 dB under the voice); the loop re-measures the mix and moves it.",
+ "end": 61.8,
+ "music": "music.mp3",
+ "bed_under": 14,
+ "voice_eq": "",
+ "events": []
+}

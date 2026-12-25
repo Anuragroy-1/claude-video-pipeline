@@ -1,0 +1,20 @@
+He saved a Moon rocket with a switch nobody had ever heard of.
+November 1969. Apollo 12 is thirty-six seconds into the sky, climbing into a storm, when lightning walks into it.
+Every screen in Houston fills with garbage, and the flight director's hand drifts toward the abort.
+But one controller has seen this exact garbage before.
+A year ago, in a Florida test nobody else watched, he chased it to a box called the SCE.
+So he says it, calm as a memo:
+Flight, EECOM. Try SCE to aux.
+And the room goes quiet.
+The capcom makes him say it twice, and then the famous line:
+"What the hell's that?"
+Nobody knows the switch. But he won't take it back.
+The call goes up.
+In the ship, the pilot's finger finds a toggle the size of a pencil eraser, and flicks it.
+Ever had a gadget die and come back when you moved the plug?
+The lightning dropped the ship's power low, and the SCE is the box that turns its readings into numbers.
+In a brownout, it lies.
+On aux, it runs on almost nothing.
+The screens fill with clean numbers, the abort hand comes off the switch, and Apollo 12 flies on, and five days later it lands on the Moon, beside a robot that landed two years before.
+And the room that laughed gives him the name they still call him:
+the steely-eyed missile man.

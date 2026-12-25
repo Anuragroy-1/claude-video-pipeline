@@ -1,0 +1,11 @@
+node_modules/
+out/
+teardown/
+.env
+public/*/voice*.wav
+public/*/voice*.mp3
+public/*/music*.mp3
+public/*/music_orig.mp3
+public/*/mix.wav
+src/films/*/words_phrasetight.json
+src/films/*/words_orig.json
